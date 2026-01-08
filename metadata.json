@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Carousel Creator AI",
+  "description": "A powerful social media carousel generator powered by Gemini AI. Create professional slides with AI-generated content, optimized layouts, and background generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
